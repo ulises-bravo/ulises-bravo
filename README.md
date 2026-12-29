@@ -12,7 +12,7 @@ A iiLEX Software Jurídico é uma plataforma de gestão jurídica usada por escr
 
 ## Onde me encontrar
 
-- Site: [ulisesbravo.labsapp.com.br](https://ulisesbravo.labsapp.com.br) ([sobre](https://ulisesbravo.labsapp.com.br/sobre))
+- Site: [ulisesbravo.labsapp.com.br](https://ulisesbravo.com.br) ([sobre](https://ulisesbravo.com.br/sobre))
 - Instagram: [@ulisesbravo_](https://www.instagram.com/ulisesbravo_)
 - LinkedIn: [linkedin.com/in/ulisesbravo](https://www.linkedin.com/in/ulisesbravo/)
 - X (Twitter): [@ulisesbravo_](https://twitter.com/ulisesbravo_)
